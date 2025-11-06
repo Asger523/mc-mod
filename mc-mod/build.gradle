@@ -1,0 +1,30 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.yourname'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+}
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:1.21.4-R0.1-SNAPSHOT'
+    // Add this for plugin messaging (BungeeCord communication)
+    implementation 'com.google.code.gson:gson:2.10.1'
+}
+
+java {
+    toolchain.languageVersion.set(JavaLanguageVersion.of(21))
+}
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
+
+jar {
+    archiveBaseName.set('MyPlugin')
+    archiveVersion.set('1.0.0')
+}

@@ -1,0 +1,6 @@
+{
+  "yaml.schemas": {
+    "https://www.schemastore.org/bungee-plugin.json": "file:///c%3A/Users/asger/Desktop/mc-mod/mc-mod/src/main/resources/plugin.yml"
+  },
+  "java.compile.nullAnalysis.mode": "disabled"
+}
